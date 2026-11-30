@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bloc "titre" : chaque page enfant pourra y mettre son propre titre -->
+    <title>{% block titre %}Gestion de tontine{% endblock %}</title>
+
+    <!-- url_for('static', ...) va chercher le fichier dans le dossier static/ -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Menu commun à toutes les pages -->
+    <nav>
+        <a href="{{ url_for('index') }}">Accueil</a>
+        <a href="{{ url_for('ajouter_membre') }}">Ajouter un membre</a>
+        <a href="{{ url_for('enregistrer_versement') }}">Enregistrer un versement</a>
+        <a href="{{ url_for('afficher_liste_membres') }}">Liste des membres</a>
+        <a href="{{ url_for('afficher_liste_tours') }}">Liste des tours</a>
+    </nav>
+
+    <!-- Bloc "contenu" : c'est ici que chaque page enfant mettra sa partie -->
+    <main>
+        {% block contenu %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>Projet Tontine</p>
+    </footer>
+
+</body>
+</html>

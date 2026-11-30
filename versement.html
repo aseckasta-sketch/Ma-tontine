@@ -1,0 +1,25 @@
+{%extends "base.html"%}
+{%block%}Ajouter un versement {%endblock%}
+{%block%}
+<body>
+    <form action="/versement">
+        <label>Membre:</label>
+        <select name="num_member" id=""></select>
+        {%for membre in membres%}
+        <option value="{{membre['num_membre']}}">
+            {{membre['prenom']}} {{membre['nom']}} {{membre['numero_telephone']}}
+        </option>
+        {%endfor%}
+        <label >Tour:</label>
+        <select name="num_tour" ></select>
+        {%for tour in tours%}
+        <option value="tour['num_tour']">
+            {{tour['date_tour']}}
+        </option>
+        {%endfor%}
+        <label for name="montant">Montant:</label>
+        <input type="number">
+        <input type="submit" value="Valider">
+    </form>
+</body>
+{%endblock%}

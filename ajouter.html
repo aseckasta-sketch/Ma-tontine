@@ -1,0 +1,30 @@
+{%extends "base.html"%}
+{%block%}Ajouter un membre{%endblock%}
+{%block%}
+<body>
+    <form action="/ajouter">
+    <p>
+        <label for="nom" name="nom">Nom:</label>
+        <input type="text">
+    </p>
+    <p>
+        <label for="prenom" name="prenom">Prenom:</label>
+        <input type="text">
+    </p>
+    <p>
+        <label for="montant" name="montant">Montant:</label>
+        <input type="number">
+    </p>
+    <p>
+        <label for="numero_telephone" name="numero_telephone">Numéro téléphone:</label>
+        <input type="number">
+    </p>
+    <p>
+        <label for="adresse" name="adresse"></label>
+        <input type="text">
+    </p>
+    <input type="submit" value="Enregistrez ce nouveau membre">
+</form>
+</body>
+{%endblock%}
+

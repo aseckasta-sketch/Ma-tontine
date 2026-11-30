@@ -1,0 +1,26 @@
+{%extends "base.html"%}
+{%block%}Voir liste des membres{%endblock%}
+{%block%}
+    <table>
+    <thead>
+        <tr>
+            <th>Prénom</th>
+            <th>Nom</th>
+            <th>Numéro de téléphone</th>
+        </tr>
+    </thead>
+    <tbody>
+        {%for m in membres%}
+        <tr>
+            <td>{{m[0]}}</td>
+            <td>{{m[1]}}</td>
+            <td>{{m[2]}}</td>
+        </tr>
+        {%endfor%}
+    </tbody>
+</table>
+    
+        
+    
+
+{%endblock%}

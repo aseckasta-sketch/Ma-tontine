@@ -1,0 +1,20 @@
+{%extends "base.html"%}
+{%block%}liste des tours{%endblock%}
+{%block%}
+<table>
+    <thead>
+        <tr>
+            <th>Numéro</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        {%for t in tours%}
+        <tr>
+            <td>{{t[0]}}</td>
+            <td>{{t[1]}}</td>
+        </tr>
+        {%endfor%}
+    </tbody>
+</table>
+{%endblock%}
